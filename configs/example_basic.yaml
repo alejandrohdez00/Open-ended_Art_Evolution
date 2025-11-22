@@ -1,0 +1,34 @@
+# Basic configuration for art evolution experiment
+
+# Experimental condition (required)
+agent_type: "gpt"
+
+# Initial concepts (required)
+concepts:
+  - "mountain"
+  - "romanticism"
+
+# Number of generations to run
+num-generations: 10
+
+# Concept management
+concept-expiry: false
+preserve-original: false
+max-unsuccessful-uses: 3
+
+# Modes
+simulation: false
+llm-as-human: false
+text-only-novelty: false
+low-budget-mode: false
+
+# Paths
+meaningful-concepts-path: "assets/concepts/meaningful_concepts.txt"
+
+# Image generation
+stable-diffusion: false
+img-size: "1024x1024"
+
+# Output
+no-logging: false
+no-visualizations: false

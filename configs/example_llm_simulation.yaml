@@ -1,0 +1,27 @@
+# Configuration for LLM-as-human simulation
+
+agent_type: "gpt"
+concepts:
+  - "ocean"
+  - "abstract"
+
+num-generations: 20
+
+# LLM simulation settings
+llm-as-human: true
+simulation: true  # Auto-enabled by llm-as-human
+unconstrained: false  # LLM must use vocabulary
+unconstrained-inspiration-gpt: false  # GPT must use vocabulary
+
+# Performance settings
+low-budget-mode: true  # Limit conversation history
+text-only-novelty: true  # Skip image generation for speed
+
+concept-expiry: false
+preserve-original: false
+
+meaningful-concepts-path: "assets/concepts/meaningful_concepts.txt"
+
+img-size: "1024x1024"
+
+no-logging: false

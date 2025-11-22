@@ -1,0 +1,23 @@
+# Fast testing configuration - for quick iterations
+
+agent_type: "random"
+concepts:
+  - "test"
+  - "concept"
+
+num-generations: 5
+
+# Speed optimizations
+simulation: true
+text-only-novelty: true  # Skip image generation
+low-budget-mode: true
+
+concept-expiry: false
+preserve-original: false
+
+meaningful-concepts-path: "assets/concepts/meaningful_concepts.txt"
+
+img-size: "512x512"  # Smaller for faster testing
+
+no-logging: false
+no-visualizations: true  # Skip visualizations for speed

@@ -1,0 +1,19 @@
+# LLM APIs
+backoff
+openai
+requests
+
+# ML & Data Science
+scikit-learn
+numpy
+safetensors
+transformers
+torch
+git+https://github.com/openai/CLIP.git
+
+# Image Processing
+Pillow
+
+# Extras
+tqdm
+
